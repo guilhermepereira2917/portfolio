@@ -28,8 +28,6 @@ export default function Intro(): ReactNode {
         </span>
       </p>
 
-      <button></button>
-
       <Contact classname="mt-2" showResumeButton={true} />
     </section>
   )

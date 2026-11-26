@@ -7,8 +7,15 @@ export interface WorkExperience {
 
 export const workExperiences: WorkExperience[] = [
   {
+    name: "uf",
+    startDate: new Date(2026, 5),
+    endDate: new Date(2026, 7),
+    url: "https://www.ufl.edu",
+  },
+  {
     name: "tmr",
     startDate: new Date(2026, 1),
+    endDate: new Date(2026, 4),
     url: "https://tmrti.com.br/",
   },
   {

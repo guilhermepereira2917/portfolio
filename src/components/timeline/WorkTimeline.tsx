@@ -25,6 +25,6 @@ export default function WorkTimeline(): ReactNode {
   })
 
   return (
-    <Timeline entries={workEntries} />
+    <Timeline entries={workEntries} initialCount={3} />
   )
 }

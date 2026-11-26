@@ -10,10 +10,10 @@ export default function EducationTimeline(): ReactNode {
     return {
       id: name,
       title: t(`education.${name}.course_name`),
-      subTitle: t(`education.${name}.instituition_name`),
+      subTitle: t(`education.${name}.institution_name`),
       startDate,
       endDate,
-      imgSrc: `/instituitions/${name}.jpg`,
+      imgSrc: `/institutions/${name}.jpg`,
       url: url,
     };
   })

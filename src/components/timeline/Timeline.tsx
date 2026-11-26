@@ -1,4 +1,4 @@
-import { ReactNode } from "react";
+import { ReactNode, useState } from "react";
 import { useTranslation } from "react-i18next";
 
 export interface TimelineEntryData {
@@ -14,16 +14,32 @@ export interface TimelineEntryData {
 
 interface TimelineProps {
   entries: TimelineEntryData[],
+  initialCount?: number,
 }
 
-export default function Timeline({ entries }: TimelineProps): ReactNode {
+export default function Timeline({ entries, initialCount }: TimelineProps): ReactNode {
+  const [expanded, setExpanded] = useState(false)
+  const { t } = useTranslation()
+
+  const collapsible = initialCount !== undefined && entries.length > initialCount
+  const visibleEntries = collapsible && !expanded ? entries.slice(0, initialCount) : entries
+
   return (
     <>
       <section className="relative mx-4 mt-2 border-2 border-hover rounded">
         <div className="absolute w-[1px] top-0 bottom-0 ml-[42px] -z-10 bg-hover" />
-        {entries.map((entry: TimelineEntryData): ReactNode => {
+        {visibleEntries.map((entry: TimelineEntryData): ReactNode => {
           return <TimelineEntry data={entry} key={entry.id} />
         })}
+
+        {collapsible && (
+          <button
+            className="relative w-full p-2 text-sm text-secondary-text bg-background border-t-2 border-hover cursor-pointer hover:text-primary-text hover:transition-all"
+            onClick={() => setExpanded(value => !value)}
+          >
+            {expanded ? `${t("timeline.show_less")} ↑` : `${t("timeline.show_more")} (${entries.length - initialCount}) ↓`}
+          </button>
+        )}
       </section>
     </>
   )

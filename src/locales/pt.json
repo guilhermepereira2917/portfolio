@@ -1,10 +1,11 @@
 {
+  "header.home": "início",
   "header.projects": "projetos",
   "header.contact": "contato",
 
   "intro.greeting": "Olá! Sou Guilherme Pereira",
-  "intro.intro": "Desenvolvedor Fullstack do Rio Grande do Sul, Brasil 🇧🇷",
-  "intro.about_me": "Sou um desenvolvedor fullstack com experiência em Delphi e Java, focado em sistemas desktop e web. Atualmente, gosto de transformar ideias em aplicações funcionais e eficientes, seja criando APIs com Spring Boot ou interfaces modernas com React!",
+  "intro.intro": "Desenvolvedor Full Stack do Rio Grande do Sul, Brasil 🇧🇷",
+  "intro.about_me": "Sou um desenvolvedor full stack com experiência em Delphi e Java, focado em sistemas desktop e web. Atualmente, gosto de transformar ideias em aplicações funcionais e eficientes, seja criando APIs com Spring Boot ou interfaces modernas com React!",
   "intro.more_1": "Atuo no desenvolvimento e manutenção de aplicações desktop e sistemas web há aproximadamente 3 anos, sempre buscando aprimoramento com certificações na área. Minha experiência mais recente foi em sistemas voltados ao agronegócio, onde implementei ferramentas para otimizar processos internos, como automação de testes manuais e reportes de erros no Jenkins, melhorando a eficiência na detecção de problemas.",
   "intro.more_2": "Também liderei o desenvolvimento de sistemas de gestão e a migração de bancos de dados para garantir compatibilidade e integridade. Durante esse período, fui responsável por mais de 100 chamados de suporte, buscando sempre soluções rápidas e eficazes para os clientes.",
   "intro.more_3": "Atualmente, curso Análise e Desenvolvimento de Sistemas para ampliar ainda mais meus conhecimentos técnicos. Estou sempre em busca de novos desafios para aplicar minhas habilidades e contribuir para o sucesso dos projetos e empresas com os quais colaboro.",
@@ -13,7 +14,7 @@
   "intro.read_less": "Ler menos",
 
   "contact.resume": "Currículo",
-  "contact.resume_file_name": "Desenvolvedor Fullstack Guilherme Pereira.pdf",
+  "contact.resume_file_name": "Desenvolvedor Full Stack Guilherme Pereira.pdf",
 
   "work.heading": "Experiência",
 
@@ -23,17 +24,23 @@
 "work.tmr.bullet_point_2": "Implementação de novas funcionalidades atuando em toda a stack, integrando frontend, regras de negócio e banco de dados.",
 "work.tmr.bullet_point_3": "Levantamento de requisitos junto aos clientes e tradução de regras de negócio em soluções escaláveis e de fácil manutenção.",
 
+  "work.uf.company_name": "Universidade da Flórida",
+  "work.uf.job_title": "Estagiário de Engenharia de Software",
+  "work.uf.bullet_point_1": "Desenvolvi a arquitetura full stack do VISTAA, um chatbot baseado em LLM que permite aos usuários gerenciar ciclos de crescimento de culturas e interagir com simulações de Modelos de Crescimento de Culturas (CGM) por meio de linguagem natural.",
+  "work.uf.bullet_point_2": "Construí uma camada de orquestração no backend com Python e FastAPI para tratar as requisições dos usuários, coordenar as respostas do LLM da OpenAI e gerenciar o estado em conversas de múltiplos turnos.",
+  "work.uf.bullet_point_3": "Projetei e implementei interfaces em React e TypeScript para configurar parâmetros de simulação, visualizar os resultados de crescimento das culturas e interagir com o assistente de LLM.",
+
   "work.oystr.company_name": "Oystr - Robôs Inteligentes",
   "work.oystr.job_title": "Desenvolvedor Java",
   "work.oystr.bullet_point_1": "Projetei e implementei robôs de RPA utilizando Java para automatizar operações jurídicas repetitivas, incluindo envio de protocolos em massa e extração de dados de sistemas judiciais.",
   "work.oystr.bullet_point_2": "Atuei na integração de sistemas e na automação de fluxos de trabalho, garantindo confiabilidade, escalabilidade e desempenho dos processos automatizados.",
   "work.oystr.bullet_point_3": "Aumentei a eficiência das operações jurídicas por meio da redução de intervenção manual e da minimização de erros de processamento.",
 
-  "work.agro1.company_name": "Agro1 - Soluções Para a Gestão do Agronegócio",
+  "work.agro1.company_name": "Agro1 - Soluções para a Gestão do Agronegócio",
   "work.agro1.job_title": "Desenvolvedor Delphi",
   "work.agro1.bullet_point_1": "Desenvolvi e mantive aplicações desktop voltadas ao agronegócio, com módulos multidisciplinares como controle financeiro, estoque, notas fiscais, entre outros.",
   "work.agro1.bullet_point_2": "Desenvolvi uma ferramenta interna para automatizar os testes manuais da equipe de QA, reduzindo o tempo de preparo de testes de 40 minutos para 10 minutos.",
-  "work.agro1.bullet_point_3": "Configurei e implementei reportes de erros no Jenkins durante o estágio de desenvolvimento, aumentando a eficiência na detecção de problemas.",
+  "work.agro1.bullet_point_3": "Configurei e implementei reportes de erros no Jenkins durante a etapa de desenvolvimento, aumentando a eficiência na detecção de problemas.",
 
   "work.system.company_name": "System Sistemas de Gestão",
   "work.system.job_title": "Desenvolvedor Delphi e Java",
@@ -44,10 +51,10 @@
   "education.heading": "Formação",
 
   "education.uri.course_name": "Bacharelado em Análise e Desenvolvimento de Sistemas",
-  "education.uri.instituition_name": "URI (Universidade Regional Integrada do Alto Uruguai e das Missões) - Erechim",
+  "education.uri.institution_name": "URI (Universidade Regional Integrada do Alto Uruguai e das Missões) - Erechim",
 
   "education.ifrs.course_name": "Curso Técnico em Informática",
-  "education.ifrs.instituition_name": "IFRS (Instituto Federal do Rio Grande do Sul) - Campus Erechim",
+  "education.ifrs.institution_name": "IFRS (Instituto Federal do Rio Grande do Sul) - Campus Erechim",
 
   "projects.heading": "Projetos",
   "projects.view_more": "ver mais",
@@ -60,11 +67,11 @@
   "project.chess.description": "Spring Chess é um jogo de xadrez em andamento, com o backend desenvolvido em Java Spring e o frontend escrito em Next.js e React. Integrado com o Stockfish.",
 
   "project.cobblemon.name": "Cobblemon (Colaborador)",
-  "project.cobblemon.description": "Mod de Minecraft mais de <strong>40 milhões de downloads</strong> combinados entre Modrinth e CurseForge, escrito em Kotlin e disponível para Fabric e NeoForge, que combina a jogabilidade inspirada em Pokémon com as mecânicas de Minecraft.",
+  "project.cobblemon.description": "Mod de Minecraft com mais de <strong>40 milhões de downloads</strong> combinados entre Modrinth e CurseForge, escrito em Kotlin e disponível para Fabric e NeoForge, que combina a jogabilidade inspirada em Pokémon com as mecânicas de Minecraft.",
 
   "project.image_processing.description": "Demonstração de uma variedade de técnicas de filtragem de imagens, com foco na legibilidade do código para ajudar estudantes a entender e implementar diferentes filtros.",
 
-  "project.webfishing.description": "Um site que lista todos os peixes, iscas e anzóis disponíveis no jogo para PC WEBFISHING, com sua interface estilizada para combinar com o design do jogo.",
+  "project.webfishing.description": "Um site que lista todos os peixes, iscas naturais e iscas artificiais disponíveis no jogo para PC WEBFISHING, com sua interface estilizada para combinar com o design do jogo.",
 
   "project.med_summaries.description": "Plataforma voltada para resumos de conteúdos de medicina, desenvolvida para facilitar o estudo. Projeto em crescimento, com mais de 100 interessados cadastrados.",
 
@@ -72,12 +79,18 @@
   "project.portfolio.description": "Exatamente o portfólio que você está vendo agora!",
 
   "timeline.present": "Atualmente",
+  "timeline.show_less": "Ver menos",
+  "timeline.show_more": "Ver mais",
+  "intro.more_3": "Comecei minha carreira em 2022 na System, onde liderei o desenvolvimento de um sistema de simulação de aposentadorias para cerca de 2.000 funcionários da Prefeitura de Erechim. Atualmente, estou concluindo a graduação em Análise e Desenvolvimento de Sistemas e sempre em busca de novos desafios.",
+  "intro.more_2": "Antes disso, desenvolvi aplicações empresariais com Delphi e React na TMR TI, criei robôs de RPA em Java para automatizar operações jurídicas na Oystr e construí ferramentas internas para sistemas do agronegócio na Agro1, incluindo uma automação de testes que reduziu o tempo de preparo do QA de 40 para 10 minutos.",
+  "intro.more_1": "Na Universidade da Flórida, desenvolvi a arquitetura full stack do VISTAA, um chatbot que permite gerenciar ciclos de crescimento de culturas e executar simulações de crescimento por meio de linguagem natural, utilizando Python, FastAPI, OpenAI e React.",
+  "intro.about_me": "Sou um desenvolvedor full stack que cria aplicações web e desktop, de APIs com Spring Boot e FastAPI a interfaces modernas com React e TypeScript. Recentemente, trabalhei com ferramentas baseadas em LLM como Estagiário de Engenharia de Software na Universidade da Flórida.",
 
   "contact.heading": "Entre em contato",
   "contact.send_message": "Enviar Mensagem",
   "contact.loading": "Enviando...",
   "contact.thanks": "Obrigado pela sua mensagem!",
-  "contact.error": "Aconteceu um erro, por favor tente novamente mais tarde.",
+  "contact.error": "Ocorreu um erro. Por favor, tente novamente mais tarde.",
 
   "contact.placeholder.name": "Nome",
   "contact.placeholder.message": "Deixe feedback sobre o site, envie uma proposta ou apenas mande um olá!"
