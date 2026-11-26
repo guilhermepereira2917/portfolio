@@ -5,10 +5,10 @@
 
   "intro.greeting": "Olá! Sou Guilherme Pereira",
   "intro.intro": "Desenvolvedor Full Stack do Rio Grande do Sul, Brasil 🇧🇷",
-  "intro.about_me": "Sou um desenvolvedor full stack com experiência em Delphi e Java, focado em sistemas desktop e web. Atualmente, gosto de transformar ideias em aplicações funcionais e eficientes, seja criando APIs com Spring Boot ou interfaces modernas com React!",
-  "intro.more_1": "Atuo no desenvolvimento e manutenção de aplicações desktop e sistemas web há aproximadamente 3 anos, sempre buscando aprimoramento com certificações na área. Minha experiência mais recente foi em sistemas voltados ao agronegócio, onde implementei ferramentas para otimizar processos internos, como automação de testes manuais e reportes de erros no Jenkins, melhorando a eficiência na detecção de problemas.",
-  "intro.more_2": "Também liderei o desenvolvimento de sistemas de gestão e a migração de bancos de dados para garantir compatibilidade e integridade. Durante esse período, fui responsável por mais de 100 chamados de suporte, buscando sempre soluções rápidas e eficazes para os clientes.",
-  "intro.more_3": "Atualmente, curso Análise e Desenvolvimento de Sistemas para ampliar ainda mais meus conhecimentos técnicos. Estou sempre em busca de novos desafios para aplicar minhas habilidades e contribuir para o sucesso dos projetos e empresas com os quais colaboro.",
+  "intro.about_me": "Sou um desenvolvedor full stack que cria aplicações web e desktop, de APIs com Spring Boot e FastAPI a interfaces modernas com React e TypeScript. Recentemente, trabalhei com ferramentas baseadas em LLM como Estagiário de Engenharia de Software na Universidade da Flórida.",
+  "intro.more_1": "Na Universidade da Flórida, desenvolvi a arquitetura full stack do VISTAA, um chatbot que permite gerenciar ciclos de crescimento de culturas e executar simulações de crescimento por meio de linguagem natural, utilizando Python, FastAPI, OpenAI e React.",
+  "intro.more_2": "Antes disso, desenvolvi aplicações empresariais com Delphi e React na TMR TI, criei robôs de RPA em Java para automatizar operações jurídicas na Oystr e construí ferramentas internas para sistemas do agronegócio na Agro1, incluindo uma automação de testes que reduziu o tempo de preparo do QA de 40 para 10 minutos.",
+  "intro.more_3": "Comecei minha carreira em 2022 na System, onde liderei o desenvolvimento de um sistema de simulação de aposentadorias para cerca de 2.000 funcionários da Prefeitura de Erechim. Atualmente, curso Análise e Desenvolvimento de Sistemas (previsão de conclusão em dezembro de 2027) e estou sempre em busca de novos desafios.",
 
   "intro.read_more": "Ler mais",
   "intro.read_less": "Ler menos",
@@ -19,15 +19,15 @@
   "work.heading": "Experiência",
 
 "work.tmr.company_name": "TMR TI - Consultoria e Desenvolvimento de Software",
-"work.tmr.job_title": "Desenvolvedor Full Stack",
-"work.tmr.bullet_point_1": "Desenvolvimento e manutenção de aplicações empresariais utilizando Delphi no backend e React na construção de interfaces web modernas.",
-"work.tmr.bullet_point_2": "Implementação de novas funcionalidades atuando em toda a stack, integrando frontend, regras de negócio e banco de dados.",
-"work.tmr.bullet_point_3": "Levantamento de requisitos junto aos clientes e tradução de regras de negócio em soluções escaláveis e de fácil manutenção.",
+"work.tmr.job_title": "Desenvolvedor Full Stack Pleno",
+"work.tmr.bullet_point_1": "Desenvolvi e mantive aplicações empresariais utilizando Delphi no backend e React na construção de interfaces web modernas.",
+"work.tmr.bullet_point_2": "Implementei novas funcionalidades atuando em toda a stack, integrando frontend, regras de negócio e banco de dados.",
+"work.tmr.bullet_point_3": "Levantei requisitos junto aos clientes e traduzi regras de negócio em soluções escaláveis e de fácil manutenção.",
 
   "work.uf.company_name": "Universidade da Flórida",
   "work.uf.job_title": "Estagiário de Engenharia de Software",
   "work.uf.bullet_point_1": "Desenvolvi a arquitetura full stack do VISTAA, um chatbot baseado em LLM que permite aos usuários gerenciar ciclos de crescimento de culturas e interagir com simulações de Modelos de Crescimento de Culturas (CGM) por meio de linguagem natural.",
-  "work.uf.bullet_point_2": "Construí uma camada de orquestração no backend com Python e FastAPI para tratar as requisições dos usuários, coordenar as respostas do LLM da OpenAI e gerenciar o estado em conversas de múltiplos turnos.",
+  "work.uf.bullet_point_2": "Construí em Python e FastAPI a camada de orquestração do backend, que coordena as respostas do LLM da OpenAI com engenharia de prompt, function calling para acionar as simulações e RAG com embeddings, além de gerenciar o estado de conversas multiturno.",
   "work.uf.bullet_point_3": "Projetei e implementei interfaces em React e TypeScript para configurar parâmetros de simulação, visualizar os resultados de crescimento das culturas e interagir com o assistente de LLM.",
 
   "work.oystr.company_name": "Oystr - Robôs Inteligentes",
@@ -44,7 +44,7 @@
 
   "work.system.company_name": "System Sistemas de Gestão",
   "work.system.job_title": "Desenvolvedor Delphi e Java",
-  "work.system.bullet_point_1": "Desenvolvi e mantive aplicações desktop Delphi e web em Java, com foco em sistemas públicos e RH.",
+  "work.system.bullet_point_1": "Desenvolvi e mantive aplicações desktop em Delphi e sistemas web em Java, com foco no setor público e em RH.",
   "work.system.bullet_point_2": "Liderei o desenvolvimento de um sistema financeiro que simulava todas as modalidades de aposentadoria para cerca de 2.000 funcionários da Prefeitura de Erechim.",
   "work.system.bullet_point_3": "Migrei bancos de dados de 5 clientes, garantindo compatibilidade entre versões e integridade dos dados.",
 
@@ -67,7 +67,7 @@
   "project.chess.description": "Spring Chess é um jogo de xadrez em andamento, com o backend desenvolvido em Java Spring e o frontend escrito em Next.js e React. Integrado com o Stockfish.",
 
   "project.cobblemon.name": "Cobblemon (Colaborador)",
-  "project.cobblemon.description": "Mod de Minecraft com mais de <strong>40 milhões de downloads</strong> combinados entre Modrinth e CurseForge, escrito em Kotlin e disponível para Fabric e NeoForge, que combina a jogabilidade inspirada em Pokémon com as mecânicas de Minecraft.",
+  "project.cobblemon.description": "Mod de Minecraft com mais de <strong>40 milhões de downloads</strong> combinados entre Modrinth e CurseForge, no qual tive <strong>75 merge requests aprovados</strong>. Escrito em Kotlin e disponível para Fabric e NeoForge, o mod combina a jogabilidade inspirada em Pokémon com as mecânicas de Minecraft.",
 
   "project.image_processing.description": "Demonstração de uma variedade de técnicas de filtragem de imagens, com foco na legibilidade do código para ajudar estudantes a entender e implementar diferentes filtros.",
 
@@ -81,10 +81,6 @@
   "timeline.present": "Atualmente",
   "timeline.show_less": "Ver menos",
   "timeline.show_more": "Ver mais",
-  "intro.more_3": "Comecei minha carreira em 2022 na System, onde liderei o desenvolvimento de um sistema de simulação de aposentadorias para cerca de 2.000 funcionários da Prefeitura de Erechim. Atualmente, estou concluindo a graduação em Análise e Desenvolvimento de Sistemas e sempre em busca de novos desafios.",
-  "intro.more_2": "Antes disso, desenvolvi aplicações empresariais com Delphi e React na TMR TI, criei robôs de RPA em Java para automatizar operações jurídicas na Oystr e construí ferramentas internas para sistemas do agronegócio na Agro1, incluindo uma automação de testes que reduziu o tempo de preparo do QA de 40 para 10 minutos.",
-  "intro.more_1": "Na Universidade da Flórida, desenvolvi a arquitetura full stack do VISTAA, um chatbot que permite gerenciar ciclos de crescimento de culturas e executar simulações de crescimento por meio de linguagem natural, utilizando Python, FastAPI, OpenAI e React.",
-  "intro.about_me": "Sou um desenvolvedor full stack que cria aplicações web e desktop, de APIs com Spring Boot e FastAPI a interfaces modernas com React e TypeScript. Recentemente, trabalhei com ferramentas baseadas em LLM como Estagiário de Engenharia de Software na Universidade da Flórida.",
 
   "contact.heading": "Entre em contato",
   "contact.send_message": "Enviar Mensagem",

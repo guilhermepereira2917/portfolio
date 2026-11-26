@@ -5,10 +5,10 @@
 
   "intro.greeting": "Hi, I'm Guilherme Pereira",
   "intro.intro": "Full Stack Developer from Brazil 🇧🇷",
-  "intro.about_me": "I am a full-stack developer with experience in Delphi and Java, focused on desktop and web systems. Currently, I enjoy turning ideas into functional and efficient applications, whether by creating APIs with Spring Boot or modern interfaces with React!",
-  "intro.more_1": "I have been developing and maintaining desktop applications and web systems for approximately 3 years, always striving for improvement through courses. My most recent experience was in agribusiness systems, where I implemented tools to optimize internal processes, such as automating manual tests and error reporting in Jenkins, improving issue detection efficiency.",
-  "intro.more_2": "I have also led the development of management systems and database migrations to ensure compatibility and integrity. During this period, I was responsible for handling over 100 support tickets, always aiming for quick and effective solutions for clients.",
-  "intro.more_3": "I am currently pursuing a degree in Software Analysis and Development to further expand my technical knowledge. I am always looking for new challenges to apply my skills and contribute to the success of the projects and companies I collaborate with.",
+  "intro.about_me": "I'm a full-stack developer who builds web and desktop applications, from APIs with Spring Boot and FastAPI to modern interfaces with React and TypeScript. Most recently, I worked on LLM-powered tools as a Software Engineering Intern at the University of Florida.",
+  "intro.more_1": "At the University of Florida, I built the full-stack architecture for VISTAA, a chatbot that lets users manage crop growth cycles and run crop growth simulations through natural language, using Python, FastAPI, OpenAI and React.",
+  "intro.more_2": "Before that, I built business applications with Delphi and React at TMR TI, developed Java RPA bots to automate legal operations at Oystr, and created internal tools for agribusiness software at Agro1, including a test automation tool that cut QA preparation time from 40 to 10 minutes.",
+  "intro.more_3": "I started my career in 2022 at System, where I led the development of a retirement simulation system for about 2,000 Erechim City Hall employees. I'm currently pursuing a degree in Software Analysis and Development (expected December 2027) and I'm always looking for new challenges.",
 
   "intro.read_more": "Read more",
   "intro.read_less": "Read less",
@@ -20,7 +20,7 @@
   "work.heading": "Work",
 
   "work.tmr.company_name": "TMR TI - Software Consulting and Development",
-  "work.tmr.job_title": "Full Stack Developer",
+  "work.tmr.job_title": "Mid-Level Full Stack Developer",
   "work.tmr.bullet_point_1": "Developed and maintained business applications using Delphi for backend logic and React for modern web interfaces.",
   "work.tmr.bullet_point_2": "Designed and implemented new features across the full stack, integrating frontend components with backend services and databases.",
   "work.tmr.bullet_point_3": "Collaborated with clients to gather requirements and translate business rules into scalable and maintainable software solutions.",
@@ -28,7 +28,7 @@
   "work.uf.company_name": "University of Florida",
   "work.uf.job_title": "Software Engineering Intern",
   "work.uf.bullet_point_1": "Developed the full-stack architecture for VISTAA, an LLM-powered chatbot that lets users manage crop growth cycles and interact with Crop Growth Model (CGM) simulations through natural language.",
-  "work.uf.bullet_point_2": "Built a backend orchestration layer in Python and FastAPI that handles user requests, coordinates OpenAI LLM responses, and manages state across multi-turn conversations.",
+  "work.uf.bullet_point_2": "Built a backend orchestration layer in Python and FastAPI that coordinates OpenAI LLM responses using prompt engineering, function calling to trigger simulations, and RAG with embeddings, while managing state across multi-turn conversations.",
   "work.uf.bullet_point_3": "Designed and implemented React and TypeScript interfaces for configuring simulation parameters, viewing crop growth results, and chatting with the LLM assistant.",
 
   "work.oystr.company_name": "Oystr - Smart Robots",
@@ -40,7 +40,7 @@
   "work.agro1.company_name": "Agro1 - Solutions for Agribusiness Management",
   "work.agro1.job_title": "Delphi Developer",
   "work.agro1.bullet_point_1": "Developed and maintained desktop applications for agribusiness, covering multidisciplinary modules such as financial control, inventory, invoicing, and more.",
-  "work.agro1.bullet_point_2": "Developed an internal tool to automate QA team’s manual testing, reducing test preparation time from 40 minutes to 10 minutes.",
+  "work.agro1.bullet_point_2": "Developed an internal tool to automate the QA team’s manual testing, reducing test preparation time from 40 minutes to 10 minutes.",
   "work.agro1.bullet_point_3": "Configured and implemented error reporting in Jenkins during the development stage, increasing efficiency in issue detection.",
   
   "work.system.company_name": "System Management Systems",
@@ -68,8 +68,8 @@
   "project.chess.name": "Spring Chess",
   "project.chess.description": "Spring Chess is a work-in-progress chess game with its backend built with Java Spring, and a frontend written in Next.js and React. Integrated with Stockfish.",
 
-  "project.cobblemon.name": "Cobblemon (Collaborator)",
-  "project.cobblemon.description": "A Minecraft mod with more than <strong>40 million combined downloads</strong> across Modrinth and CurseForge, written in Kotlin and available for Fabric and NeoForge, blending Pokémon-inspired gameplay with Minecraft mechanics.",
+  "project.cobblemon.name": "Cobblemon (Contributor)",
+  "project.cobblemon.description": "A Minecraft mod with more than <strong>40 million combined downloads</strong> across Modrinth and CurseForge, where I've had <strong>75 merge requests approved</strong>. Written in Kotlin and available for Fabric and NeoForge, blending Pokémon-inspired gameplay with Minecraft mechanics.",
 
   "project.image_processing.name": "Image Processing",
   "project.image_processing.description": "This project offers a variety of image filters, with a focus on code readability to help learners understand and code different filtering techniques.",
@@ -86,10 +86,6 @@
   "timeline.present": "Present",
   "timeline.show_less": "Show less",
   "timeline.show_more": "Show more",
-  "intro.more_3": "I started my career in 2022 at System, where I led the development of a retirement simulation system for about 2,000 Erechim City Hall employees. I'm currently finishing my degree in Software Analysis and Development and I'm always looking for new challenges.",
-  "intro.more_2": "Before that, I built business applications with Delphi and React at TMR TI, developed Java RPA bots to automate legal operations at Oystr, and created internal tools for agribusiness software at Agro1, including a test automation tool that cut QA preparation time from 40 to 10 minutes.",
-  "intro.more_1": "At the University of Florida, I built the full-stack architecture for VISTAA, a chatbot that lets users manage crop growth cycles and run crop growth simulations through natural language, using Python, FastAPI, OpenAI and React.",
-  "intro.about_me": "I'm a full-stack developer who builds web and desktop applications, from APIs with Spring Boot and FastAPI to modern interfaces with React and TypeScript. Most recently, I worked on LLM-powered tools as a Software Engineering Intern at the University of Florida.",
 
   "technology.java": "Java",
   "technology.spring": "Spring",
